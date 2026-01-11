@@ -1,0 +1,29 @@
+# Maven
+target/
+*.war
+*.ear
+*.apk
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Node/Angular
+node_modules/
+dist/
+.angular/
+package-lock.json
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
